@@ -1,0 +1,122 @@
+[
+  {
+    "id": "fraud_001",
+    "type": "amount_spike",
+    "description": "A cardholder who typically spends $30-80 on groceries and gas was charged $2,847 at an electronics retailer. The transaction occurred at 2:14 AM, outside the cardholder's normal activity window of 8 AM - 9 PM. Investigation revealed the card number had been compromised through a phishing email.",
+    "indicators": "Unusually large transaction amount, outside normal spending range, late night purchase, atypical merchant category"
+  },
+  {
+    "id": "fraud_002",
+    "type": "amount_spike",
+    "description": "A customer with an average transaction of $45 was billed $1,523 at a luxury goods store in a shopping mall. The purchase was 34x the customer's typical spending amount. The cardholder confirmed they did not make this purchase.",
+    "indicators": "Transaction amount far exceeding historical average, luxury category unusual for this customer"
+  },
+  {
+    "id": "fraud_003",
+    "type": "amount_spike",
+    "description": "Three high-value transactions totaling $4,200 were made at different online retailers within a 45-minute window. The cardholder's typical online spending was under $100 per transaction. The rapid succession of large purchases triggered fraud detection.",
+    "indicators": "Multiple large transactions in quick succession, online purchases significantly above normal amounts"
+  },
+  {
+    "id": "fraud_004",
+    "type": "card_testing",
+    "description": "Seven transactions of $1.00-$4.50 were made at different gas stations within 12 minutes. This pattern is consistent with card testing, where a stolen card number is validated with small charges before a large fraudulent purchase. A $1,890 charge at an electronics store followed 20 minutes later.",
+    "indicators": "Rapid-fire small transactions, multiple merchants in short timeframe, followed by large purchase"
+  },
+  {
+    "id": "fraud_005",
+    "type": "card_testing",
+    "description": "A card that had been inactive for 3 weeks suddenly processed 5 transactions of $0.50-$2.00 at online subscription services within 8 minutes. This is a common card testing pattern used to verify stolen card details before making larger purchases.",
+    "indicators": "Sudden activity after dormancy, multiple micro-transactions, rapid succession at online merchants"
+  },
+  {
+    "id": "fraud_006",
+    "type": "card_testing",
+    "description": "Twelve small transactions ranging from $1.00 to $3.00 were processed across different fast food chains within 20 minutes. The cardholder's typical transaction frequency was 2-3 per day. This burst of activity suggests automated card validation by fraudsters.",
+    "indicators": "Transaction frequency spike, many small charges, diverse merchant locations"
+  },
+  {
+    "id": "fraud_007",
+    "type": "geo_anomaly",
+    "description": "A cardholder based in Chicago had a transaction at a retail store in Miami, followed 30 minutes later by another transaction at a gas station in Chicago. The physical impossibility of traveling 1,900 km in 30 minutes indicates the Miami transaction was made by someone else using the card details.",
+    "indicators": "Geographically impossible travel speed, transactions in distant cities within impossible timeframe"
+  },
+  {
+    "id": "fraud_008",
+    "type": "geo_anomaly",
+    "description": "A customer who exclusively shops within a 15 km radius of their home suddenly had a $670 charge at a department store 800 km away. No travel-related charges (airline, hotel, rental car) preceded this transaction, suggesting the card was used without the owner traveling.",
+    "indicators": "Transaction far from home with no travel pattern, large amount at unfamiliar location"
+  },
+  {
+    "id": "fraud_009",
+    "type": "geo_anomaly",
+    "description": "Two transactions occurred 3,200 km apart within a 2-hour window. The first was a grocery purchase near the cardholder's home, and the second was an ATM withdrawal in a different country. The implied travel speed of 1,600 km/h exceeds commercial aviation.",
+    "indicators": "Cross-border transaction, impossible travel speed, ATM withdrawal in foreign location"
+  },
+  {
+    "id": "fraud_010",
+    "type": "category_anomaly",
+    "description": "A cardholder whose spending was exclusively in groceries, gas, and dining suddenly had a $450 transaction at a jewelry store. This category had never appeared in the customer's 2-year transaction history. The cardholder later reported their wallet was stolen.",
+    "indicators": "First-ever purchase in luxury category, departure from established spending patterns"
+  },
+  {
+    "id": "fraud_011",
+    "type": "category_anomaly",
+    "description": "A customer with a spending profile focused on home improvement and groceries had three transactions at gaming and entertainment venues totaling $800 within one evening. These categories were completely absent from their prior 18 months of history.",
+    "indicators": "Spending in categories with zero prior history, multiple transactions in new categories in one session"
+  },
+  {
+    "id": "fraud_012",
+    "type": "category_anomaly",
+    "description": "A retired customer whose transactions were limited to pharmacy, grocery, and medical categories suddenly had purchases at a nightclub and a sporting goods store. The spending pattern was inconsistent with the customer's demographic profile and established behavior.",
+    "indicators": "Categories inconsistent with demographic, abrupt departure from established patterns"
+  },
+  {
+    "id": "fraud_013",
+    "type": "amount_spike",
+    "description": "A college student with an average transaction of $15-25 was charged $3,100 for premium electronics. The amount was 150x the cardholder's average. The card had been skimmed at a compromised ATM the previous week.",
+    "indicators": "Extreme amount deviation, transaction 100x+ above average, skimming-related compromise"
+  },
+  {
+    "id": "fraud_014",
+    "type": "timing_anomaly",
+    "description": "A cardholder who exclusively transacts between 7 AM and 8 PM had three purchases between 1 AM and 4 AM. The late-night transactions were at a liquor store, a gas station, and an online electronics retailer. The customer confirmed they were asleep during this period.",
+    "indicators": "Transactions outside established activity window, late night purchases, multiple charges while cardholder was inactive"
+  },
+  {
+    "id": "fraud_015",
+    "type": "timing_anomaly",
+    "description": "A customer's card was used for a weekend shopping spree totaling $2,400 across five stores. The cardholder's spending history showed they exclusively shopped on weekdays, never on weekends. The behavioral deviation was the first indicator of compromise.",
+    "indicators": "Weekend transactions for a weekday-only shopper, high total spend, multiple stores"
+  },
+  {
+    "id": "fraud_016",
+    "type": "velocity_anomaly",
+    "description": "A card that normally processes 1-2 transactions per day suddenly had 8 transactions within 3 hours. While individual amounts were within normal range, the frequency was 4x the customer's established pattern. This velocity spike preceded a large unauthorized purchase.",
+    "indicators": "Transaction frequency significantly above normal, burst of activity in short window"
+  },
+  {
+    "id": "fraud_017",
+    "type": "amount_spike",
+    "description": "A small business owner with typical B2B transactions of $200-500 was charged $8,750 for wholesale inventory from an unfamiliar supplier. The amount was 17x the normal range and the merchant was not in the customer's established vendor list.",
+    "indicators": "Amount far exceeding business norms, unfamiliar merchant, deviation from established vendor relationships"
+  },
+  {
+    "id": "fraud_018",
+    "type": "combined",
+    "description": "A cardholder experienced a cluster of anomalies: a $1,200 purchase at an electronics store 400 km from home at 3 AM, followed by two more transactions totaling $800 at nearby stores within the next hour. The combination of geographic distance, unusual timing, high amounts, and rapid succession strongly indicated fraud.",
+    "indicators": "Multiple simultaneous anomaly types: geographic, temporal, amount, and velocity"
+  },
+  {
+    "id": "fraud_019",
+    "type": "combined",
+    "description": "After 6 months of consistent grocery-and-gas spending averaging $60 per transaction, a card was used for a $950 hotel booking in another state, followed by $400 at a restaurant and $300 at a clothing store. The geographic shift, category change, and elevated amounts all occurred simultaneously.",
+    "indicators": "Sudden lifestyle change in spending pattern, geographic shift, amount elevation, new categories"
+  },
+  {
+    "id": "fraud_020",
+    "type": "card_testing",
+    "description": "A recently issued card was used for 15 micro-transactions of $0.25-$1.00 at various online digital services within 5 minutes. The card had only been activated 2 days prior and had no prior purchase history. This pattern is characteristic of automated card validation bots.",
+    "indicators": "New card with no history, automated micro-transaction pattern, digital-only merchants, extreme velocity"
+  }
+]

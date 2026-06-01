@@ -1,0 +1,73 @@
+{
+  "model_type": "lstm_autoencoder",
+  "optimal_threshold": 1.0764397382736206,
+  "percentile_thresholds": {
+    "p95": 0.5563665628433228,
+    "p99": 0.7934713363647461,
+    "p999": 1.7014808654785156
+  },
+  "window_size": 15,
+  "n_features": 16,
+  "hidden_dim": 64,
+  "latent_dim": 16,
+  "n_layers": 2,
+  "dropout": 0.2,
+  "best_val_loss": 0.25276893505248027,
+  "best_f1": 0.3824317036274894,
+  "feature_cols": [
+    "amt",
+    "hour",
+    "day_of_week",
+    "is_weekend",
+    "is_night",
+    "time_since_last",
+    "time_since_last_log",
+    "txn_count_24h",
+    "amt_log",
+    "amt_deviation",
+    "amt_zscore",
+    "dist_from_last",
+    "dist_from_last_log",
+    "speed_kmh",
+    "speed_log",
+    "category_risk"
+  ],
+  "feature_weights": [
+    5.0,
+    1.5,
+    1.5,
+    2.0,
+    1.5,
+    1.5,
+    0.0,
+    0.0,
+    2.0,
+    4.0,
+    3.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "high_signal_features": {
+    "amt": 5.0,
+    "amt_deviation": 4.0,
+    "amt_zscore": 3.0,
+    "is_weekend": 2.0,
+    "amt_log": 2.0,
+    "hour": 1.5,
+    "day_of_week": 1.5,
+    "time_since_last": 1.5,
+    "is_night": 1.5
+  },
+  "dead_features": [
+    "dist_from_last",
+    "dist_from_last_log",
+    "speed_kmh",
+    "speed_log",
+    "time_since_last_log",
+    "category_risk",
+    "txn_count_24h"
+  ]
+}
